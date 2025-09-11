@@ -328,3 +328,6 @@ main().catch(err => {
   console.error('❌ Startup error:', err);
   process.exit(1);
 });
+
+// ab chalgya hai code
+ 
